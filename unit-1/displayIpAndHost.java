@@ -1,7 +1,7 @@
 import java.net.InetAddress;
 
 class DisplayIpAndHost {
-    public static void Main(string[] args){
+    public static void main(String[] args){
         try{
 
             InetAddress localHost = InetAddress.getLocalHost();
@@ -11,7 +11,7 @@ class DisplayIpAndHost {
 
             System.out.println("Host Name: " + hostName);
             System.out.println("IP Address: " + ipAddress);
-        }catch(unknownHostException e){
+        }catch(Exception e){
             System.err.println("Could not determine local network information.");
             e.printStackTrace();
         }
